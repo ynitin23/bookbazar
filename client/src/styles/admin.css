@@ -1,0 +1,127 @@
+/* PAGE BG */
+.admin-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+  padding-bottom: 40px;
+}
+
+/* CONTAINER */
+.admin-container {
+  max-width: 1000px;
+  margin: 30px auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* TITLE */
+.admin-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #1e3c72;
+}
+
+/* TABLE */
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  table-layout: fixed;
+}
+
+.admin-table th,
+.admin-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ddd;
+}
+
+.admin-table th {
+  background: #1e3c72;
+  color: white;
+}
+
+/* COLUMN WIDTH */
+.col-title { width: 60%; text-align: left; }
+.col-price { width: 15%; text-align: center; }
+.col-action { width: 25%; text-align: center; }
+
+/* BUTTONS */
+.edit-btn {
+  background: #1e3c72;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.delete-btn {
+  background: red;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.save-btn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.cancel-btn {
+  background: gray;
+  color: white;
+  border: none;
+  padding: 8px 18px;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+/* EDIT BOX */
+.edit-box {
+  margin-top: 25px;
+  padding: 20px;
+  background: #f5f7fb;
+  border-radius: 10px;
+}
+
+.edit-box input {
+  display: block;
+  margin: 10px 0;
+  padding: 10px;
+  width: 100%;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+.section-title{
+  margin-bottom:15px;
+}
+
+.book-form{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  margin-bottom:20px;
+}
+
+.book-form input{
+  padding:10px;
+  border-radius:6px;
+  border:1px solid #ccc;
+}
+
+.add-btn{
+  background:green;
+  color:white;
+  border:none;
+  padding:10px 20px;
+  border-radius:6px;
+  cursor:pointer;
+}

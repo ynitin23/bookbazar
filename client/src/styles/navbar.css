@@ -1,0 +1,59 @@
+/* ===== NAVBAR ===== */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+
+  /* SAME COLOR AS HOME BACKGROUND */
+  background: linear-gradient(120deg, #1e3c72, #2a5298);
+
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+/* LEFT LOGO */
+.nav-left .logo {
+  margin: 0;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+/* RIGHT LINKS */
+.nav-right a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+}
+
+.nav-right a:hover {
+  text-decoration: underline;
+}
+
+/* LOGOUT BUTTON */
+.logout-btn {
+  margin-left: 20px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: none;
+  background: white;
+  color: #1e3c72;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.logout-btn:hover {
+  background: #ddd;
+}
+
+/* SEARCH BAR */
+.nav-search {
+  padding: 8px;
+  border-radius: 5px;
+  border: none;
+  width: 250px;
+}
